@@ -1,8 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
-    margin: 0px;
-    padding: 0px;
-    zoom: 1.1;
+    margin: 0;
+    padding: 0;
+}
+
+img, video {
+    max-width: 100%;
 }
 
 /*Poner la img de fondo*/
@@ -315,4 +322,190 @@ footer div article.footer1 p {
     width: 100%;
     height: 50%;
     object-fit: cover;
+}
+
+@media (max-width: 900px) {
+    .principal {
+        min-height: 720px;
+    }
+
+    .menu {
+        padding: 12px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 10px 0;
+        gap: 16px;
+    }
+
+    .menu ul li.login {
+        margin-left: 0;
+    }
+
+    .contenidoPrincipal {
+        margin: 12% 7%;
+    }
+
+    .contenidoPrincipal h1.eslogan1 {
+        font-size: clamp(38px, 8vw, 54px);
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer div {
+        grid-template-columns: 2fr 1fr;
+        margin: 0 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 12px 16px;
+    }
+
+    .menu-toggle {
+        margin-left: auto;
+    }
+
+    .menu ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        background: rgba(14, 18, 24, 0.96);
+        border-radius: 8px;
+        margin-top: 12px;
+        padding: 8px 16px;
+    }
+
+    .menu ul.is-open {
+        display: flex;
+    }
+
+    .menu ul li,
+    .menu ul li:first-child {
+        margin: 0;
+    }
+
+    .menu ul li:first-child {
+        display: none;
+    }
+
+    .menu ul li a {
+        display: block;
+        padding: 12px 4px;
+    }
+
+    .menu ul li.login {
+        margin: 8px 0 4px;
+        text-align: center;
+    }
+
+    .principal {
+        min-height: 680px;
+    }
+
+    .contenidoPrincipal {
+        margin: 18% 20px;
+    }
+
+    .contenidoPrincipal p.prin::before {
+        width: 28px;
+    }
+
+    .contenidoPrincipal h1.eslogan1 {
+        font-size: clamp(32px, 11vw, 44px);
+        line-height: 1.05;
+    }
+
+    .contenidoPrincipal p.descripcionPrincipal {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .botones {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .contenidoPrincipal a.pueblo {
+        margin-left: 0;
+    }
+
+    .PitStop,
+    .peliculas {
+        padding: 40px 20px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .ImagenesInicio {
+        height: 220px;
+    }
+
+    footer div {
+        grid-template-columns: 1fr;
+        margin: 0 20px;
+    }
+
+    footer div article.footer1 {
+        max-width: 100%;
+    }
+
+    .footer4 form {
+        max-width: 420px;
+    }
+
+    .footer4 form input {
+        min-width: 0;
+        flex: 1;
+        padding: 12px;
+    }
+
+    .pf {
+        padding: 16px 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .contenidoPrincipal h1.eslogan1 {
+        font-size: 30px;
+    }
+
+    .botones {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .contenidoPrincipal a.personajes,
+    .contenidoPrincipal a.pueblo {
+        text-align: center;
+    }
+
+    .footer4 form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer4 form button {
+        margin-left: 0;
+        width: 100%;
+    }
 }
