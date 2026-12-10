@@ -12,7 +12,7 @@ img, video {
     max-width: 100%;
 }
 
-/*Poner la img de fondo*/
+
 .principal {
     position: relative;
     min-height: 1000px;
@@ -29,12 +29,12 @@ img, video {
     object-fit: cover;
     z-index: 0;
 }
-/* Menú y contenido por encima del vídeo */
+
 .menu, .contenidoPrincipal {
     position: relative;
     z-index: 2;
 }
-/*los p van a ser grises*/
+
 p {
     color: #dddddd;
 }
@@ -92,7 +92,6 @@ nav a {
     transform: translateX(-50%);
 }
 
-/*Contenido principal*/
 .contenidoPrincipal {
     margin: 10%;
 }
@@ -163,7 +162,6 @@ nav a {
 
 .tarjeta p{
     color: #5B6475;
-
 }
 
 .tarjeta a {
@@ -178,6 +176,7 @@ nav a {
 .peliculas{
     background-color: #0E1218;
     padding: 50px;
+    padding-bottom: 150px;
 }
 .tituloSaga{
     color: white;
