@@ -1,88 +1,121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="..//radiadorSprings.css">
+    <link rel="stylesheet" href="../radiadorSprings.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <script src="..//script.js"></script>
+    <script src="../script.js" defer></script>
     <title>Radiador Springs</title>
 </head>
 <body>
-    <div>
+    <header>
         <nav class="menu">
             <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
             <ul>
-                <li><img src="..//images/logo.png" alt="Logo"></li>
+                <li class="logo"><a href="index.html"><img src="../images/logo.png" alt="Cars, inicio"></a></li>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="personajes.html">Personajes</a></li>
                 <li><a class="active" href="radiadorSprings.html">Radiador Springs</a></li>
-                <li><a href="palmares.html">Palmares</a></li>                    <li class="login"><a href="login.html">Unete al club</a></li>
+                <li><a href="palmares.html">Palmarés</a></li>
+                <li class="login"><a href="login.html">Únete al club</a></li>
             </ul>
         </nav>
-    </div>
-    <div class="slogan">
-        <p>Inicio / <b>Radiador Springs</b></p>
-        <h2>RADIADOR SPRINGS</h2>
-        <p>Un pequeño pueblo con una gran historia</p>
-        <img src="..//images/RadiadorSpringsNeon.jpg" alt="RadiadorSpringsNeon">
-    </div>
-    <div class="division">
-        <div class="izq">
-            <h3>UN PEQUEÑO PUEBLO CON UNA GRAN HISTORIA</h3>
-            <p>Radiador Springs es una localidad ficticia en la historica Ruta66. Sus calles, negocios y habitantes conservan el espiritu de los viajes por carretera y una comunidad que se apoya mutuamente</p>
-            <div class="aaa">
-                <p class="tar">Ruta 66</p>
-                <p class="tar">Comunidad</p>
-                <p class="tar">Viajes por carretera</p>
+    </header>
+
+    <main>
+        <section class="cabecera">
+            <p class="migas"><a href="index.html">Inicio</a> / Radiador Springs</p>
+            <h1>RADIADOR SPRINGS</h1>
+            <p class="subtitulo">Un pequeño pueblo con una gran historia.</p>
+            <img class="foto-principal" src="../images/RadiadorSpringsNeon.jpg" alt="Calle principal de Radiador Springs iluminada de noche">
+        </section>
+
+        <section class="historia">
+            <div class="historia-texto">
+                <h2>UN PEQUEÑO PUEBLO CON UNA GRAN HISTORIA</h2>
+                <p>Radiador Springs es una localidad ficticia situada en la histórica Ruta 66. Sus calles, negocios y habitantes conservan el espíritu de los viajes por carretera y de una comunidad que se apoya mutuamente.</p>
+                <div class="etiquetas">
+                    <span>Ruta 66</span>
+                    <span>Comunidad</span>
+                    <span>Viajes por carretera</span>
+                </div>
             </div>
+            <img class="foto-historia" src="../images/cahaow.jpg" alt="Edificios y luces del pueblo al atardecer">
+        </section>
+
+        <section class="lugares">
+            <p class="sobrelinea">EXPLORA</p>
+            <h2>LUGARES IMPRESCINDIBLES</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <img src="../images/cahaow.jpg" alt="Calle con hoteles y negocios de Radiador Springs">
+                    <h3>Casa de la amistad</h3>
+                    <p>Un lugar lleno de luces, recuerdos y buenos viajeros que siempre te reciben.</p>
+                    <a href="#galeria">Explorar <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/PistaRadiadorSprings.jpg" alt="Paisaje rocoso de la Ruta 66">
+                    <h3>Paisajes de la Ruta 66</h3>
+                    <p>Montañas, desierto y carreteras que cuentan la historia de este camino.</p>
+                    <a href="#galeria">Explorar <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/RadiadorSpringsNeon.jpg" alt="Radiador Springs iluminado por sus letreros de neón">
+                    <h3>El lugar que cambió a Rayo</h3>
+                    <p>Un pequeño pueblo que enseña el valor de la amistad y la familia.</p>
+                    <a href="#galeria">Explorar <span>➜</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="galeria" id="galeria">
+            <h2>GALERÍA DE LA RUTA 66</h2>
+            <div class="fotos-galeria">
+                <img src="../images/cahaow.jpg" alt="Vista de una calle de Radiador Springs">
+                <img src="../images/RadiadorSpringsNeon.jpg" alt="Luces de neón en la Ruta 66">
+                <img src="../images/PistaRadiadorSprings.jpg" alt="Montañas del desierto junto a la carretera">
+                <img src="../images/cahaow.jpg" alt="Negocios del pueblo al anochecer">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie-contenido">
+            <section>
+                <img class="logo-pie" src="../images/logo.png" alt="Cars">
+                <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
+            </section>
+            <section>
+                <h2>EXPLORAR</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>LA SAGA</h2>
+                <ul>
+                    <li>Cars (2006)</li>
+                    <li>Cars 2 (2011)</li>
+                    <li>Cars 3 (2017)</li>
+                </ul>
+            </section>
+            <section>
+                <h2>ÚNETE AL CLUB</h2>
+                <p>Novedades de la saga, sin ruido.</p>
+                <form>
+                    <label class="solo-lectores" for="correo">Correo electrónico</label>
+                    <input id="correo" type="email" placeholder="tu@email.com">
+                    <button type="submit">Únete</button>
+                </form>
+            </section>
         </div>
-        <div class="derech">
-            <img src="..//images/cahaow.jpg" alt="Imagen">
-        </div>
-    </div>
+        <p class="derechos">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar.</p>
+    </footer>
 </body>
-<footer>
-    <hr class="rojo">
-    <div>
-        <article class="footer1">
-            <img src="..//images/logo.png" alt="logo">
-            <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
-            <div class="redes-sociales">
-                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                <a href="mailto:correo@gmail.com"><i class="fa-regular fa-envelope"></i></a>
-                <a href="https://tudominio.com" target="_blank"><i class="fa-solid fa-globe"></i></a>
-            </div>
-        </article>
-        <article class="footer2">
-            <p>EXPLORAR</p>
-            <ul>
-                <li><a class="active" href="index.html">Inicio</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="radiadorSprings.html">Radiador Springs</a></li>
-                <li><a href="palmares.html">Palmares</a></li>
-            </ul>
-        </article>
-        <article class="footer3">
-            <p>LA SAGA</p>
-            <ul>
-                <li>Cars (2006)</li>
-                <li>Cars 2 (2011)</li>
-                <li>Cars 3 (2017)</li>
-            </ul>
-        </article>
-        <article class="footer4">
-            <p>ÚNETE AL CLUB</p>
-            <p>Novedades de la saga, sin ruido</p>
-            <form>
-                <input type="email" placeholder="tu@email.com">
-                <button type="submit">Únete al club</button>
-            </form>  
-        </article>
-    </div>
-    <hr class="fin">
-    <p class="pf">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar</p>
-</footer>
 </html>
