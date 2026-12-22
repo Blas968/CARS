@@ -3,6 +3,9 @@
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     margin: 0;
     background-color: white;
     color: #111820;
@@ -66,14 +69,15 @@ h1, h2, h3, p {
 /* ZONA PRINCIPAL: dos columnas */
 main {
     display: flex;
-    min-height: 400px;
+    flex: 1;
+    min-height: 560px;
 }
 
 .lado-imagen {
     display: flex;
     flex-direction: column;
     width: 50%;
-    padding: 40px 60px;
+    padding: 60px max(40px, calc((100vw - 1200px) / 2)) 50px 60px;
     background-image: linear-gradient(rgba(10, 13, 18, 0.5), rgba(10, 13, 18, 0.95)), url('images/intro.png');
     background-size: cover;
     background-position: center;
@@ -81,9 +85,9 @@ main {
 }
 
 .sobrelinea {
-    margin-bottom: 24px;
+    margin-bottom: 28px;
     color: #d5d9de;
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 1px;
 }
 
@@ -98,18 +102,18 @@ main {
 }
 
 .lado-imagen h1 {
-    max-width: 300px;
-    margin-bottom: 16px;
+    max-width: 480px;
+    margin-bottom: 20px;
     font-family: 'Roboto Condensed', sans-serif;
     font-weight: 900;
-    font-size: 44px;
+    font-size: 64px;
     line-height: 1.05;
 }
 
 .texto-imagen {
-    max-width: 260px;
+    max-width: 380px;
     color: #d5d9de;
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -123,14 +127,14 @@ main {
 
 .pie-imagen p {
     margin: 0;
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 1px;
 }
 
 .pie-imagen span {
     font-family: 'Roboto Condensed', sans-serif;
     font-weight: 700;
-    font-size: 44px;
+    font-size: 72px;
     line-height: 1;
 }
 
@@ -138,44 +142,45 @@ main {
 .lado-formulario {
     display: flex;
     align-items: center;
+    justify-content: center;
     width: 50%;
-    padding: 40px 60px;
+    padding: 50px 40px;
     background-color: #f3f4f5;
 }
 
 .caja-login {
     width: 100%;
-    max-width: 255px;
+    max-width: 440px;
 }
 
 .caja-login h2 {
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     font-family: 'Roboto Condensed', sans-serif;
     font-weight: 900;
-    font-size: 26px;
+    font-size: 40px;
 }
 
 .intro {
-    margin-bottom: 24px;
+    margin-bottom: 32px;
     color: #68717b;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .caja-login label {
     display: block;
-    margin-bottom: 6px;
-    font-size: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
     font-weight: 500;
 }
 
 .caja-login input[type="email"],
 .caja-login input[type="password"] {
     width: 100%;
-    margin-bottom: 14px;
+    margin-bottom: 20px;
     border: 1px solid #c9cdd1;
-    padding: 10px;
+    padding: 14px;
     background-color: white;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .campo-password {
@@ -183,16 +188,16 @@ main {
 }
 
 .campo-password input {
-    padding-right: 36px;
+    padding-right: 44px;
 }
 
 .ojo {
     position: absolute;
     top: 0;
     right: 0;
-    height: 36px;
+    height: 47px;
     border: 0;
-    padding: 0 10px;
+    padding: 0 14px;
     background-color: transparent;
     color: #68717b;
     cursor: pointer;
@@ -202,11 +207,12 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 14px;
+    margin-bottom: 20px;
 }
 
 .opciones label {
     margin: 0;
+    font-size: 13px;
     font-weight: 400;
 }
 
@@ -216,39 +222,39 @@ main {
 
 .opciones a {
     color: #e3262e;
-    font-size: 10px;
+    font-size: 13px;
     text-decoration: none;
 }
 
 .boton-rojo {
     width: 100%;
     border: 0;
-    padding: 12px;
+    padding: 16px;
     background-color: #e3262e;
     color: white;
-    font-size: 11px;
+    font-size: 14px;
     cursor: pointer;
 }
 
 .registro {
-    margin-top: 22px;
+    margin-top: 32px;
     border-top: 1px solid #dde0e3;
-    padding-top: 16px;
+    padding-top: 24px;
     text-align: center;
 }
 
 .registro p {
-    margin-bottom: 12px;
+    margin-bottom: 14px;
     color: #68717b;
-    font-size: 10px;
+    font-size: 13px;
 }
 
 .boton-borde {
     display: block;
     border: 1px solid #111820;
-    padding: 11px;
+    padding: 15px;
     color: #111820;
-    font-size: 11px;
+    font-size: 14px;
     text-decoration: none;
 }
 
@@ -385,8 +391,20 @@ footer {
         padding: 40px 20px;
     }
 
+    main {
+        min-height: 0;
+    }
+
     .lado-imagen h1 {
-        font-size: 36px;
+        font-size: 40px;
+    }
+
+    .pie-imagen {
+        padding-top: 40px;
+    }
+
+    .pie-imagen span {
+        font-size: 48px;
     }
 
     .caja-login {

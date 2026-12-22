@@ -1,157 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="..//personajes.css">
+    <link rel="stylesheet" href="../personajes.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <script src="..//script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="../script.js" defer></script>
     <title>Personajes</title>
 </head>
 <body>
-
-    <nav class="menu">
-        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-        <ul>
-            <li><img src="..//images/logo.png" alt="Logo"></li>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a class="active" href="personajes.html">Personajes</a></li>
-            <li><a href="radiadorSprings.html">Radiador Springs</a></li>
-            <li><a href="palmares.html">Palmares</a></li>
-            <li class="login"><a href="login.html">Unete al club</a></li>
-        </ul>
-    </nav>
-
-    
-
-    <div class="fila">
-      <p class="iniciox"><span>Inicio /</span> Personajes</p>
-      <div>
-      <h1>PERSONAJES PRINCIPALES</h1>
-      <p class="subtitulo">Los protagonistas que dan vida a la saga Cars.</p>
-
-      <div class="filtros">
-        <button class="activo">Todos</button>
-        <button>Cars</button>
-        <button>Cars 2</button>
-        <button>Cars 3</button>
-      </div>
-      </div>
-
-      <input class="buscador" type="text" placeholder="🔍 Buscar personaje...">
-    </div>
-
-    <div class="protagonista">
-        <img class= "prota" src="../images/MACEN.png" alt="">
-
-        <div class="contenido">
-            <p class="pildora">PROTAGONISTA</p>
-            <h1>Rayo McQueen</h1>
-            <p>Un coche de carreras talentoso y ambicioso. Aprende que el éxito también se mide por la amistad y el trabajo en equipo.</p>
-            <div class="sagas">
-                <p>Cars</p>
-                <p>cars 2</p>
-                <p>cars 3</p>
-            </div>
-            <div class="btn-prota">
-                <button class="btn-rojo">Ver ficha ➜</button>
-                <button class="btn-negro">Ver sus carreras ➜</button>
-            </div>
-        </div>
-
-    </div>
-
-    <div class="maspersonajes">
-        <h2 class="tituloPersonajes">MÁS PERSONAJES</h2>
-
-        <div class="tarjetas">
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="../images/MATEX.png" alt="">
-                <h3>Mate </h3>
-                <p>La grúa leal, divertida y espontánea; el mejor amigo de Rayo y el corazón de Radiador Springs</p>
-                <p class="flechaP">Ver ficha <span>➜</span></p>
-            </article>
-
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="../images/SALLY.png" alt="">
-                <h3>Sally Carrera</h3>
-                <p>Un Porsche que ama el pueblo y ayuda a Rayo a descubrir una vida auténtica.</p>
-                <p class="flechaP">Ver ficha <span>➜</span></p>
-            </article>
-
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="..//images/dov.png" alt="">
-                <h3>Doc Hudson</h3>
-                <p>El veterano campeón conocido como el Fabuloso Hudson Hornet. Mentor de Rayo.</p>
-                <p class="flechaP">Ver ficha ➜</p>
-            </article>
-
-            <div class="pildoraPj">
-                <p>También destacan</p>
-                <p class="pildoraLu">Luigi</p>
-                <p class="pildoraGu">Guido</p>
-                <p class="pildoraRa">Ramón</p>
-                <p class="pildoraFl">Flo</p>
-                <p class="pildoraSh">Sheriff</p>
-            </div>  
-        </div>
-
-    </div>
-
-    <div class="conectPueblo">
-        <div class="conectPueblo-texto">
-            <h2>¿QUIERES VER DÓNDE VIVEN?</h2>
-            <p>Descubre Radiador Springs, el pueblo que cambió la vida de Rayo.</p>
-        </div>
-
-        <a class="conectPueblo-boton" href="radiadorSprings.html">Descubrir el pueblo <span>➜</span></a>
-    </div>
-    
-</body>
-<footer>
-    <hr class="rojo">
-    <div>
-        <article class="footer1">
-            <img src="..//images/logo.png" alt="logo">
-            <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
-            <div class="redes-sociales">
-                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                <a href="mailto:correo@gmail.com"><i class="fa-regular fa-envelope"></i></a>
-                <a href="https://tudominio.com" target="_blank"><i class="fa-solid fa-globe"></i></a>
-            </div>
-        </article>
-        <article class="footer2">
-            <p>EXPLORAR</p>
+    <header>
+        <nav class="menu">
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
             <ul>
-                <li><a class="active" href="index.html">Inicio</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
+                <li class="logo"><a href="index.html"><img src="../images/logo.png" alt="Cars, inicio"></a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="active" href="personajes.html">Personajes</a></li>
                 <li><a href="radiadorSprings.html">Radiador Springs</a></li>
-                <li><a href="palmares.html">Palmares</a></li>
+                <li><a href="palmares.html">Palmarés</a></li>
+                <li class="login"><a href="login.html">Únete al club</a></li>
             </ul>
-        </article>
-        <article class="footer3">
-            <p>LA SAGA</p>
-            <ul>
-                <li>Cars (2006)</li>
-                <li>Cars 2 (2011)</li>
-                <li>Cars 3 (2017)</li>
-            </ul>
-        </article>
-        <article class="footer4">
-            <p>ÚNETE AL CLUB</p>
-            <p>Novedades de la saga, sin ruido</p>
-            <form>
-                <input type="email" placeholder="tu@email.com">
-                <button type="submit">Únete al club</button>
-            </form>  
-        </article>
-    </div>
-    <hr class="fin">
-    <p class="pf">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar</p>
-</footer>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecera">
+            <p class="migas"><a href="index.html">Inicio</a> / Personajes</p>
+            <div class="fila">
+                <div class="titulo">
+                    <h1>PERSONAJES PRINCIPALES</h1>
+                    <p class="subtitulo">Los protagonistas que dan vida a la saga Cars.</p>
+                    <div class="filtros">
+                        <button class="activo" type="button">Todos</button>
+                        <button type="button">Cars</button>
+                        <button type="button">Cars 2</button>
+                        <button type="button">Cars 3</button>
+                    </div>
+                </div>
+                <input class="buscador" type="text" placeholder="🔍 Buscar personaje...">
+            </div>
+        </section>
+
+        <section class="protagonista">
+            <img class="prota" src="../images/MACEN.png" alt="Rayo McQueen">
+            <div class="contenido">
+                <p class="pildora">PROTAGONISTA</p>
+                <h2>RAYO MCQUEEN</h2>
+                <p class="descripcion">Un coche de carreras talentoso y ambicioso. Aprende que el éxito también se mide por la amistad y el trabajo en equipo.</p>
+                <div class="sagas">
+                    <span>Cars</span>
+                    <span>Cars 2</span>
+                    <span>Cars 3</span>
+                </div>
+                <div class="btn-prota">
+                    <a class="btn-rojo" href="#">Ver ficha ➜</a>
+                    <a class="btn-link" href="palmares.html">Ver sus carreras <span>➜</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="maspersonajes">
+            <h2 class="titulo-seccion">MÁS PERSONAJES</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <img src="../images/MATEX.png" alt="Mate">
+                    <h3>Mate (Tow Mater)</h3>
+                    <p>La grúa leal, divertida y espontánea; el mejor amigo de Rayo y el corazón de Radiador Springs.</p>
+                    <a href="#">Ver ficha <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/SALLY.png" alt="Sally Carrera">
+                    <h3>Sally Carrera</h3>
+                    <p>Un Porsche que ama el pueblo y ayuda a Rayo a descubrir una vida auténtica.</p>
+                    <a href="#">Ver ficha <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/dov.png" alt="Doc Hudson">
+                    <h3>Doc Hudson</h3>
+                    <p>El veterano campeón conocido como el Fabuloso Hudson Hornet. Mentor de Rayo.</p>
+                    <a href="#">Ver ficha <span>➜</span></a>
+                </article>
+            </div>
+
+            <div class="destacan">
+                <p>TAMBIÉN DESTACAN</p>
+                <span>Luigi</span>
+                <span>Guido</span>
+                <span>Ramón</span>
+                <span>Flo</span>
+                <span>Sheriff</span>
+            </div>
+        </section>
+
+        <section class="conectPueblo">
+            <div class="conectPueblo-texto">
+                <h2>¿QUIERES VER DÓNDE VIVEN?</h2>
+                <p>Descubre Radiador Springs, el pueblo que cambió la vida de Rayo.</p>
+            </div>
+            <a class="conectPueblo-boton" href="radiadorSprings.html">Descubrir el pueblo <span>➜</span></a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="linea-roja"></div>
+        <div class="pie-contenido">
+            <section>
+                <img class="logo-pie" src="../images/logo.png" alt="Cars">
+                <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
+            </section>
+            <section>
+                <h2>EXPLORAR</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>LA SAGA</h2>
+                <ul>
+                    <li>Cars (2006)</li>
+                    <li>Cars 2 (2011)</li>
+                    <li>Cars 3 (2017)</li>
+                </ul>
+            </section>
+            <section>
+                <h2>ÚNETE AL CLUB</h2>
+                <p>Novedades de la saga, sin ruido.</p>
+                <form>
+                    <label class="solo-lectores" for="correo">Correo electrónico</label>
+                    <input id="correo" type="email" placeholder="tu@email.com">
+                    <button type="submit">Únete al club ➜</button>
+                </form>
+            </section>
+        </div>
+        <p class="derechos">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar.</p>
+    </footer>
+</body>
 </html>
