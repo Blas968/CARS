@@ -1,144 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <script src="../script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="../script.js" defer></script>
     <title>Cars</title>
 </head>
 <body>
-    <div class="principal">
+    <section class="principal">
         <video class="video-fondo" autoplay muted loop playsinline>
-            <source src="..//video/Mcqueen.mp4" type="video/mp4">
+            <source src="../video/Mcqueen.mp4" type="video/mp4">
         </video>
-    <nav class="menu">
-        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-        <ul>
-            <li><img src="..//images/logo.png" alt="Logo"></li>
-            <li><a class="active" href="index.html">Inicio</a></li>
-            <li><a href="personajes.html">Personajes</a></li>
-            <li><a href="radiadorSprings.html">Radiador Springs</a></li>
-            <li><a href="palmares.html">Palmares</a></li>
-            <li class="login"><a href="login.html">Unete al club</a></li>
-        </ul>
-    </nav>
-    <div class="contenidoPrincipal">
-        <p class="prin">LA LEYENDA DE RAYO MCQUEEN</p>
-        <h1 class="eslogan1">LIGERO COMO UNA MOTO,</h1>
-        <h1 class="eslogan1">POTENTE COMO UN CAMION</h1>
-        <p class="descripcionPrincipal">Del novato prometedor al campeón que aprendió que ganar no lo es todo. Una saga, tres actos y una carretera que lo cambió todo.</p>
-        <div class="botones">
-            <a class="personajes" href="personajes.html">Ver personajes ➜</a>
-            <a class="pueblo" href="radiadorSprings.html">Visitar pueblo</a>
-        </div>
-    </div>
-    </div>
-    <div class = "PitStop">
-        <p class="explora"> 01 - EXPLORA</p>
-        <h2 class="tituloPit">ELIGUE TU PIT STOP</h2>
-        <P class="descripcionP">Tres paradas para recorrer el universo Cars.</P>
-        <div class="tarjetas">
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="../images/tododz.jpg" alt="">
-                <h3>Personajes principales</h3>
-                <p>Rayo, Mate, Sally y Doc: los protagonistas que dan vida a la saga.</p>
-                <a href="personajes.html">Conocerlos <span class="flecha">➜</span></a>
-            </article>
 
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="../images/cahaow.jpg" alt="">
-                <h3>Radiador Spring</h3>
-                <p>Un pequeño pueblo de la Ruta 66 donde todo cambia.</p>
-                <a href="radiadorSprings.html">Visitar el pueblo <span class="flecha">➜</span></a>
-            </article>
+        <header>
+            <nav class="menu">
+                <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+                <ul>
+                    <li class="logo"><a href="index.html"><img src="../images/logo.png" alt="Cars, inicio"></a></li>
+                    <li><a class="active" href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                    <li class="login"><a href="login.html">Únete al club</a></li>
+                </ul>
+            </nav>
+        </header>
 
-            <article class="tarjeta">
-                <img class= "ImagenesInicio" src="..//images/pixton.jpg" alt="">
-                <h3>Copas Piston y legado</h3>
-                <p>La trayectoria de Rayo: de novato a icono del automovilismo.</p>
-                <a href="palmares.html">Ver el palmarés <span class="flecha">➜</span></a>
-            </article>
-            
-        </div>
-    </div>
-    <div class="peliculas">
-        <p class="saga">02 - LA SAGA</p>
-        <h2 class="tituloSaga">LA SAGA EN TRES ACTOS</h2>
-        <div class="tarjetas">
-            <article class="tarjetaActo">
-                <hr>
-                <p class="acto">ACTO I</p>
-                <h1 class="anio">2006</h1>
-                <h3 class="nombrePeli">Cars</h3>
-                <p class="informacion">Un campeón prometedor descubre que ganar no lo es todo.</p>
-            </article>
-
-            <article class="tarjetaActo">
-                <hr>
-                <p class="acto">ACTO II</p>
-                <h1 class="anio">2011</h1>
-                <h3 class="nombrePeli">Cars 2</h3>
-                <p class="informacion">Gran Premio Mundial, espionaje internacional y mucha aventura.</p>
-            </article>
-            
-            <article class="tarjetaActo">
-                <hr>
-                <p class="acto">ACTO III</p>
-                <h1 class="anio">2017</h1>
-                <h3 class="nombrePeli">Cars 3</h3>
-                <p class="informacion">Rayo se enfrenta a una nueva generación de corredores.</p>
-            </article>
-
-        </div>
-    </div>
-</body>
-<footer>
-    <hr class="rojo">
-    <div>
-        <article class="footer1">
-            <img src="..//images/logo.png" alt="logo">
-            <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
-            <div class="redes-sociales">
-                <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                <a href="mailto:correo@gmail.com"><i class="fa-regular fa-envelope"></i></a>
-                <a href="https://tudominio.com" target="_blank"><i class="fa-solid fa-globe"></i></a>
+        <div class="contenidoPrincipal">
+            <p class="prin">LA LEYENDA DE RAYO MCQUEEN</p>
+            <h1>LIGERO COMO UNA MOTO,<br>POTENTE COMO UN CAMIÓN</h1>
+            <p class="descripcionPrincipal">Del novato prometedor al campeón que aprendió que ganar no lo es todo. Una saga, tres actos y una carretera que lo cambió todo.</p>
+            <div class="botones">
+                <a class="btn-rojo" href="personajes.html">Ver personajes ➜</a>
+                <a class="btn-borde" href="radiadorSprings.html">Visitar pueblo</a>
             </div>
-        </article>
-        <article class="footer2">
-            <p>EXPLORAR</p>
-            <ul>
-                <li><a class="active" href="index.html">Inicio</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="radiadorSprings.html">Radiador Springs</a></li>
-                <li><a href="palmares.html">Palmares</a></li>
-            </ul>
-        </article>
-        <article class="footer3">
-            <p>LA SAGA</p>
-            <ul>
-                <li>Cars (2006)</li>
-                <li>Cars 2 (2011)</li>
-                <li>Cars 3 (2017)</li>
-            </ul>
-        </article>
-        <article class="footer4">
-            <p>ÚNETE AL CLUB</p>
-            <p>Novedades de la saga, sin ruido</p>
-            <form>
-                <input type="email" placeholder="tu@email.com">
-                <button type="submit">Únete al club</button>
-            </form>  
-        </article>
-    </div>
-    <hr class="fin">
-    <p class="pf">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar</p>
-</footer>
+        </div>
+    </section>
+
+    <main>
+        <section class="pitstop">
+            <p class="sobrelinea">01 — EXPLORA</p>
+            <h2>ELIGE TU PIT STOP</h2>
+            <p class="subtitulo">Tres paradas para recorrer el universo Cars.</p>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <img src="../images/tododz.jpg" alt="Personajes principales de Cars">
+                    <h3>Personajes principales</h3>
+                    <p>Rayo, Mate, Sally y Doc: los protagonistas que dan vida a la saga.</p>
+                    <a href="personajes.html">Conocerlos <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/cahaow.jpg" alt="Calle de Radiador Springs">
+                    <h3>Radiador Springs</h3>
+                    <p>Un pequeño pueblo de la Ruta 66 donde todo cambia.</p>
+                    <a href="radiadorSprings.html">Visitar el pueblo <span>➜</span></a>
+                </article>
+                <article class="tarjeta">
+                    <img src="../images/pixton.jpg" alt="Copa Piston">
+                    <h3>Copas Piston y legado</h3>
+                    <p>La trayectoria de Rayo: de novato a icono del automovilismo.</p>
+                    <a href="palmares.html">Ver el palmarés <span>➜</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="saga">
+            <p class="sobrelinea">02 — LA SAGA</p>
+            <h2>LA SAGA EN TRES ACTOS</h2>
+            <div class="actos">
+                <article class="acto">
+                    <p class="numero-acto">ACTO I</p>
+                    <p class="anio">2006</p>
+                    <h3>Cars</h3>
+                    <p class="informacion">Un campeón prometedor descubre que ganar no lo es todo.</p>
+                </article>
+                <article class="acto">
+                    <p class="numero-acto">ACTO II</p>
+                    <p class="anio">2011</p>
+                    <h3>Cars 2</h3>
+                    <p class="informacion">Gran Premio Mundial, espionaje internacional y mucha aventura.</p>
+                </article>
+                <article class="acto">
+                    <p class="numero-acto">ACTO III</p>
+                    <p class="anio">2017</p>
+                    <h3>Cars 3</h3>
+                    <p class="informacion">Rayo se enfrenta a una nueva generación de corredores.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="linea-roja"></div>
+        <div class="pie-contenido">
+            <section>
+                <img class="logo-pie" src="../images/logo.png" alt="Cars">
+                <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
+            </section>
+            <section>
+                <h2>EXPLORAR</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>LA SAGA</h2>
+                <ul>
+                    <li>Cars (2006)</li>
+                    <li>Cars 2 (2011)</li>
+                    <li>Cars 3 (2017)</li>
+                </ul>
+            </section>
+            <section>
+                <h2>ÚNETE AL CLUB</h2>
+                <p>Novedades de la saga, sin ruido.</p>
+                <form>
+                    <label class="solo-lectores" for="correo">Correo electrónico</label>
+                    <input id="correo" type="email" placeholder="tu@email.com">
+                    <button type="submit">Únete al club ➜</button>
+                </form>
+            </section>
+        </div>
+        <p class="derechos">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar.</p>
+    </footer>
+</body>
 </html>
