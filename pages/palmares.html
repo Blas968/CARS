@@ -1,13 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="..//styles.css">
-    <script src="..//script.js"></script>
-    <title>Palmares</title>
+    <title>Copas Piston · Palmarés y legado | Cars</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../palmares.css">
 </head>
 <body>
-    
+    <header>
+        <nav class="menu contenedor" aria-label="Principal">
+            <a class="logo" href="index.html"><img src="../images/logo.png" alt="Cars, inicio"></a>
+            <div class="enlaces">
+                <a href="index.html">Inicio</a>
+                <a href="personajes.html">Personajes</a>
+                <a href="radiadorSprings.html">Radiador Springs</a>
+                <a class="activo" href="palmares.html" aria-current="page">Palmarés</a>
+            </div>
+            <a class="boton" href="login.html">Únete al club</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecera contenedor">
+            <p class="migas"><a href="index.html">Inicio</a> / Copas Piston y legado</p>
+            <h1>Copas Piston · Palmarés y legado</h1>
+            <p>Los campeonatos y los gestos que hicieron historia en la pista.</p>
+            <div class="columnas">
+                <article>
+                    <span class="icono" aria-hidden="true">🏆</span>
+                    <h2>7 Copas Piston</h2>
+                    <p>Con siete títulos, Rayo McQueen igualó el récord de The King.</p>
+                </article>
+                <article>
+                    <span class="icono" aria-hidden="true">⚑</span>
+                    <h2>De la pista a los boxes</h2>
+                    <p>El número 95 pasó de luchar por la victoria a guiar a Cruz Ramírez.</p>
+                </article>
+                <article>
+                    <span class="icono" aria-hidden="true">☆</span>
+                    <h2>Reconocimiento</h2>
+                    <p>Su gesto con The King le ganó el respeto de toda la afición.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="hitos gris">
+            <div class="contenedor">
+                <h2>Hitos de su carrera</h2>
+                <ol class="columnas">
+                    <li>
+                        <span class="numero" aria-hidden="true">1</span>
+                        <h3>Novato y aspirante al título</h3>
+                        <p>En su primera temporada se jugó la copa en un desempate a tres.</p>
+                    </li>
+                    <li>
+                        <span class="numero" aria-hidden="true">2</span>
+                        <h3>Tetracampeón de la Piston Cup</h3>
+                        <p>Antes del Gran Premio Mundial, Rayo ya había ganado cuatro copas.</p>
+                    </li>
+                    <li>
+                        <span class="numero" aria-hidden="true">3</span>
+                        <h3>Campeón y mentor</h3>
+                        <p>Tras siete títulos, ayudó a Cruz a ganar su primera carrera en Florida.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="galeria contenedor">
+            <h2>Galería de trofeos y momentos</h2>
+            <div class="fotos">
+                <img class="principal" src="../images/AllRacers.jpg" alt="Los corredores de la Copa Piston bajo un cielo de tormenta">
+                <div class="pequenas">
+                    <img src="../images/3Racers.jpg" alt="Rayo McQueen por delante de Chick Hicks y The King">
+                    <img class="storm" src="../images/stormVSyayoVSramirez.png" alt="Rayo McQueen, Cruz Ramírez y Jackson Storm en carrera">
+                </div>
+            </div>
+        </section>
+
+        <!-- Momentos de las tres películas -->
+        <div class="gris">
+            <div class="historias contenedor">
+                <article>
+                    <img class="rescate" src="../images/RayoHelpingKing.jpg" alt="Rayo empuja a The King hasta la meta">
+                    <div>
+                        <p class="etiqueta">Cars · 2006</p>
+                        <h2>La copa que Rayo regaló</h2>
+                        <p>Rayo tenía la meta a unos metros cuando vio a The King fuera de la pista. Frenó en seco y dejó pasar a Chick Hicks. Después dio media vuelta para empujar al veterano hasta la meta y que pudiera terminar su última carrera sobre ruedas.</p>
+                    </div>
+                </article>
+                <article class="invertido">
+                    <img src="../images/RayoVSRayo.jpg" alt="Dos versiones de Rayo McQueen frente a frente">
+                    <div>
+                        <p class="etiqueta">Cars 2 · 2011</p>
+                        <h2>De novato a tetracampeón</h2>
+                        <p>Con las enseñanzas de Doc Hudson y el apoyo de sus amigos de Radiador Springs, Rayo ganó cuatro Copas Piston. Cuando llegó la invitación al Gran Premio Mundial, el 95 salió a competir por las calles de Tokio, Porto Corsa y Londres.</p>
+                    </div>
+                </article>
+                <article>
+                    <img src="../images/Colección dorada de trofeos Piston Cup.png" alt="Los siete trofeos dorados de la Copa Piston">
+                    <div>
+                        <p class="etiqueta">Cars 3 · 2017</p>
+                        <h2>Siete copas, igualando a The King</h2>
+                        <p>Con su séptima copa, Rayo igualó el récord de Strip Weathers, el legendario The King. En las 500 de Florida decidió cederle su sitio a Cruz Ramírez. Desde los boxes la guio hasta la victoria, como Doc había hecho con él.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <section class="legado">
+            <h2 class="etiqueta">El legado</h2>
+            <p>Rayo deja una huella que va más allá de los trofeos. Amistad, humildad, resiliencia y generosidad. Inspira a la nueva generación y demuestra que un campeón también sabe apoyar a otros.</p>
+        </section>
+
+        <section class="gris">
+            <div class="salida contenedor">
+                <div>
+                    <h2>¿Seguimos la ruta?</h2>
+                    <p>Vuelve al inicio o conoce a los personajes de la saga.</p>
+                </div>
+                <a class="boton" href="index.html">Volver al inicio</a>
+                <a class="boton rojo" href="personajes.html">Ver personajes</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <hr class="linea">
+        <div class="pie contenedor">
+            <article class="footer1">
+                <img src="../images/logo.png" alt="logo">
+                <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
+                <div class="redes-sociales">
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="mailto:correo@gmail.com">Correo</a>
+                    <a href="https://tudominio.com" target="_blank">Web</a>
+                </div>
+            </article>
+            <article class="footer2">
+                <p>EXPLORAR</p>
+                <ul>
+                    <li><a class="active" href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                </ul>
+            </article>
+            <article class="footer3">
+                <p>LA SAGA</p>
+                <ul>
+                    <li>Cars (2006)</li>
+                    <li>Cars 2 (2011)</li>
+                    <li>Cars 3 (2017)</li>
+                </ul>
+            </article>
+            <article class="footer4">
+                <p>ÚNETE AL CLUB</p>
+                <p>Novedades de la saga, sin ruido</p>
+                <form>
+                    <input type="email" aria-label="Correo electrónico" placeholder="tu@email.com">
+                    <button type="submit">Únete al club</button>
+                </form>
+            </article>
+        </div>
+        <hr class="fin">
+        <p class="pf contenedor">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar</p>
+    </footer>
 </body>
 </html>
