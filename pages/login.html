@@ -1,11 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="../login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="../script.js" defer></script>
+    <title>Únete al club</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="menu">
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul>
+                <li class="logo"><a href="index.html"><img src="../images/logo.png" alt="Cars, inicio"></a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+                <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                <li><a href="palmares.html">Palmarés</a></li>
+                <li class="login"><a class="active" href="login.html">Únete al club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="lado-imagen">
+            <p class="sobrelinea">05 — ÚNETE AL CLUB</p>
+            <h1>LA PRÓXIMA VUELTA ES CONTIGO.</h1>
+            <p class="texto-imagen">La pasión por Cars se vive en equipo. Vuelve a tu lugar en la parrilla.</p>
+            <div class="pie-imagen">
+                <p>UNA PASIÓN. UN EQUIPO.</p>
+                <span>95</span>
+            </div>
+        </section>
+
+        <section class="lado-formulario">
+            <div class="caja-login">
+                <h2>ÚNETE AL CLUB</h2>
+                <p class="intro">Inicia sesión y sigue disfrutando del universo Cars.</p>
+
+                <form>
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" type="email" placeholder="tu@email.com">
+
+                    <label for="password">Contraseña</label>
+                    <div class="campo-password">
+                        <input id="password" type="password" placeholder="Introduce tu contraseña">
+                        <button class="ojo" type="button" aria-label="Mostrar contraseña">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="opciones">
+                        <label class="recordar"><input type="checkbox"> Recordar sesión</label>
+                        <a href="#">¿Olvidaste tu contraseña?</a>
+                    </div>
+
+                    <button class="boton-rojo" type="submit">Iniciar sesión ➜</button>
+                </form>
+
+                <div class="registro">
+                    <p>¿Todavía no formas parte del equipo?</p>
+                    <a class="boton-borde" href="#">Crear cuenta</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie-contenido">
+            <section>
+                <img class="logo-pie" src="../images/logo.png" alt="Cars">
+                <p>Velocidad, amistad y una leyenda sobre ruedas. Web de fans de la saga Cars.</p>
+            </section>
+            <section>
+                <h2>EXPLORAR</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="personajes.html">Personajes</a></li>
+                    <li><a href="radiadorSprings.html">Radiador Springs</a></li>
+                    <li><a href="palmares.html">Palmarés</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>LA SAGA</h2>
+                <ul>
+                    <li>Cars (2006)</li>
+                    <li>Cars 2 (2011)</li>
+                    <li>Cars 3 (2017)</li>
+                </ul>
+            </section>
+            <section>
+                <h2>ÚNETE AL CLUB</h2>
+                <p>Novedades de la saga, sin ruido.</p>
+                <form>
+                    <label class="solo-lectores" for="correo">Correo electrónico</label>
+                    <input id="correo" type="email" placeholder="tu@email.com">
+                    <button type="submit">Únete</button>
+                </form>
+            </section>
+        </div>
+        <p class="derechos">© 2026 Cars · Universo Racing · Proyecto de fans · Cars es una marca de Disney/Pixar.</p>
+    </footer>
 </body>
 </html>

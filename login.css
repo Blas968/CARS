@@ -1,0 +1,405 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    color: #111820;
+    font-family: 'Roboto', sans-serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+/* MENÚ */
+.menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 28px;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu .logo {
+    margin-right: auto;
+}
+
+.menu .logo img {
+    width: 70px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.menu a {
+    color: #111820;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.menu .login {
+    background-color: #e3262e;
+    padding: 12px 16px;
+}
+
+.menu .login a {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* ZONA PRINCIPAL: dos columnas */
+main {
+    display: flex;
+    min-height: 400px;
+}
+
+.lado-imagen {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 40px 60px;
+    background-image: linear-gradient(rgba(10, 13, 18, 0.5), rgba(10, 13, 18, 0.95)), url('images/intro.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.sobrelinea {
+    margin-bottom: 24px;
+    color: #d5d9de;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.sobrelinea::before {
+    content: '';
+    display: inline-block;
+    width: 22px;
+    height: 1px;
+    margin-right: 10px;
+    background-color: #e3262e;
+    vertical-align: middle;
+}
+
+.lado-imagen h1 {
+    max-width: 300px;
+    margin-bottom: 16px;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 44px;
+    line-height: 1.05;
+}
+
+.texto-imagen {
+    max-width: 260px;
+    color: #d5d9de;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.pie-imagen {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+    padding-top: 80px;
+}
+
+.pie-imagen p {
+    margin: 0;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.pie-imagen span {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 1;
+}
+
+/* FORMULARIO */
+.lado-formulario {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    padding: 40px 60px;
+    background-color: #f3f4f5;
+}
+
+.caja-login {
+    width: 100%;
+    max-width: 255px;
+}
+
+.caja-login h2 {
+    margin-bottom: 8px;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 26px;
+}
+
+.intro {
+    margin-bottom: 24px;
+    color: #68717b;
+    font-size: 11px;
+}
+
+.caja-login label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.caja-login input[type="email"],
+.caja-login input[type="password"] {
+    width: 100%;
+    margin-bottom: 14px;
+    border: 1px solid #c9cdd1;
+    padding: 10px;
+    background-color: white;
+    font-size: 11px;
+}
+
+.campo-password {
+    position: relative;
+}
+
+.campo-password input {
+    padding-right: 36px;
+}
+
+.ojo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 36px;
+    border: 0;
+    padding: 0 10px;
+    background-color: transparent;
+    color: #68717b;
+    cursor: pointer;
+}
+
+.opciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.opciones label {
+    margin: 0;
+    font-weight: 400;
+}
+
+.opciones input {
+    margin-right: 4px;
+}
+
+.opciones a {
+    color: #e3262e;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.boton-rojo {
+    width: 100%;
+    border: 0;
+    padding: 12px;
+    background-color: #e3262e;
+    color: white;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.registro {
+    margin-top: 22px;
+    border-top: 1px solid #dde0e3;
+    padding-top: 16px;
+    text-align: center;
+}
+
+.registro p {
+    margin-bottom: 12px;
+    color: #68717b;
+    font-size: 10px;
+}
+
+.boton-borde {
+    display: block;
+    border: 1px solid #111820;
+    padding: 11px;
+    color: #111820;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    padding: 50px max(28px, calc((100% - 1064px) / 2)) 20px;
+    background-color: #111820;
+    color: white;
+}
+
+.pie-contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 32px;
+}
+
+.pie-contenido section > p {
+    color: #b7bec6;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.logo-pie {
+    width: 100px;
+    height: 45px;
+    margin-bottom: 12px;
+    object-fit: contain;
+}
+
+.pie-contenido h2 {
+    color: #9da6b0;
+    font-size: 13px;
+}
+
+.pie-contenido ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pie-contenido li {
+    margin-bottom: 9px;
+    color: #dce0e4;
+    font-size: 13px;
+}
+
+.pie-contenido a {
+    color: #dce0e4;
+    text-decoration: none;
+}
+
+.pie-contenido form {
+    display: flex;
+    gap: 8px;
+}
+
+.pie-contenido input {
+    min-width: 0;
+    padding: 10px;
+}
+
+.pie-contenido button {
+    border: 0;
+    padding: 10px;
+    background-color: #e3262e;
+    color: white;
+}
+
+.derechos {
+    margin: 30px 0 0;
+    border-top: 1px solid #39424b;
+    padding-top: 18px;
+    color: #9da6b0;
+    font-size: 12px;
+}
+
+.solo-lectores {
+    position: absolute;
+    left: -10000px;
+}
+
+/* MÓVIL */
+@media (max-width: 700px) {
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: 1px solid #aeb3b9;
+        padding: 6px 10px;
+        background-color: white;
+        font-size: 18px;
+    }
+
+    .menu ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding-top: 12px;
+    }
+
+    .menu ul.is-open {
+        display: flex;
+    }
+
+    .menu .logo {
+        display: none;
+    }
+
+    .menu li a {
+        display: block;
+        padding: 12px 4px;
+    }
+
+    .menu .login {
+        margin-top: 8px;
+        padding: 0 8px;
+        text-align: center;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .lado-imagen,
+    .lado-formulario {
+        width: 100%;
+        padding: 40px 20px;
+    }
+
+    .lado-imagen h1 {
+        font-size: 36px;
+    }
+
+    .caja-login {
+        max-width: 100%;
+    }
+
+    .pie-contenido {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+    .pie-contenido {
+        grid-template-columns: 1fr;
+    }
+}
