@@ -1,4 +1,3 @@
-/* Estilos generales */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -48,7 +47,6 @@ img {
     object-fit: cover;
 }
 
-/* Menú y botones */
 header {
     border-bottom: 1px solid #eee;
 }
@@ -99,7 +97,6 @@ header {
     background-color: #c71616;
 }
 
-/* Presentación e hitos */
 .cabecera {
     padding: 44px 0 60px;
 }
@@ -163,7 +160,6 @@ header {
     line-height: 36px;
 }
 
-/* Galería */
 .fotos {
     display: flex;
     justify-content: space-between;
@@ -191,7 +187,6 @@ header {
     object-position: center 10%;
 }
 
-/* Historias de las películas */
 .historias {
     padding: 80px 0;
 }
@@ -212,7 +207,6 @@ header {
     aspect-ratio: 1.3;
 }
 
-/* La foto original tiene dos franjas negras arriba y abajo. */
 .historias .rescate {
     aspect-ratio: 16 / 9;
 }
@@ -231,7 +225,6 @@ header {
     margin-bottom: 14px;
 }
 
-/* Legado y enlaces finales */
 .legado {
     background-color: #0e1217;
     color: white;
@@ -262,7 +255,6 @@ header {
     margin-right: auto;
 }
 
-/* Tablets y móviles */
 @media (max-width: 1000px) {
     .contenedor {
         width: 90%;
@@ -362,7 +354,6 @@ header {
     }
 }
 
-/* Pie de página */
 footer {
     background-color: black;
     color: white;
